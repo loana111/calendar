@@ -1,0 +1,89 @@
+body {
+    background-image: url("kuromi.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+      font-size: 3.5rem;
+      text-align: center;
+      margin: 1rem 0;
+      text-shadow: 2px 2px 8px #b30059;
+      font-weight: 900;
+    }
+    
+.calendar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; 
+    gap: 20px; 
+}
+
+.month {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 330px; 
+    background-image: url("pink.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 8px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+.month-header {
+    background-color:rgb(17, 68, 88);
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    width: 100%;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #ccc;
+}
+
+.table th {
+    background-color: #ddd;
+    padding: 8px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.table td {
+    height: 40px;
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.table td.today {
+    background-color: #ffeb3b;
+    font-weight: bold;
+}
+
+.hollidays {
+    display: block;
+    font-size: 7px;
+}
+
+.table td:hover {
+    background-color: #3cbb15;
+    color: white;
+}
